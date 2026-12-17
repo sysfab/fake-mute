@@ -1,8 +1,8 @@
 [package]
 name = "fake-mute"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
-description = "I like discord"
+description = "Fake mute and fake deafen buttons in the account bar while in a call (Desktop)"
 authors = ["sysfab"]
 
 [lib]
