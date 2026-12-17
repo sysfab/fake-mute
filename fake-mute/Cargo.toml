@@ -1,0 +1,19 @@
+[package]
+name = "fake-mute"
+version = "0.1.0"
+edition = "2024"
+description = "I like discord"
+authors = ["sysfab"]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+sunbird-sdk = { git = "https://github.com/sunbird-tools/sunbird" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
